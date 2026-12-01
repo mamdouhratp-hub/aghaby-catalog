@@ -935,8 +935,11 @@ const categories = [
 
             const whatsappUrl = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
             window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        
+      cart = [];
+updateCartUI();
+renderCatalog();
         }
-
         // Event Listeners Setup
         function setupEventListeners() {
             // Search Input
